@@ -1,1 +1,1 @@
-Welcome to the Under-Cover-Games wiki!
+This is a proxy server to use
